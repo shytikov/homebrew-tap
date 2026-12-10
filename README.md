@@ -1,19 +1,18 @@
 # Shytikov Homebrew Tap
 
-This tap packages [Troglobit mg](https://github.com/troglobit/mg) and [kg](https://github.com/troglobit/kg), lightweight terminal editors with Emacs keybindings.
+This tap packages [Troglobit mg](https://github.com/troglobit/mg), a lightweight terminal editor with Emacs keybindings.
 
 ## How do I install these formulae?
 
-`brew install shytikov/tap/mg shytikov/tap/kg`
+`brew install shytikov/tap/mg`
 
-Or `brew tap shytikov/tap` and then `brew install mg kg`.
+Or `brew tap shytikov/tap` and then `brew install mg`.
 
 Or, in a `brew bundle` `Brewfile`:
 
 ```ruby
 tap "shytikov/tap"
 brew "mg"
-brew "kg"
 ```
 
 ## Documentation
