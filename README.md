@@ -20,12 +20,6 @@ brew install shytikov/tap/lagom
 brew install shytikov/tap/epub2txt
 ```
 
-The latest Lagom release is installed by default. To install Lagom `1.0.0`, use:
-
-```sh
-brew install shytikov/tap/lagom@1.0
-```
-
 Or add the tap once, then install one or both apps by name:
 
 ```sh
