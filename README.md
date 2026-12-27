@@ -1,4 +1,4 @@
-# Shytikov Homebrew Tap
+# Homebrew Tap
 
 This tap contains the following apps:
 
