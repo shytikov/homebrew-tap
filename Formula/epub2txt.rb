@@ -1,4 +1,4 @@
-class Epub2txt2 < Formula
+class Epub2txt < Formula
   desc "Command-line utility for extracting text from EPUB documents"
   homepage "https://github.com/kevinboone/epub2txt2"
   url "https://github.com/kevinboone/epub2txt2/archive/0fbee89e89b0550d7adfeccf5e60fa3bf32f3d59.tar.gz"
