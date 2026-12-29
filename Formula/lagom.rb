@@ -1,27 +1,27 @@
 class Lagom < Formula
   desc "Offline terminal EPUB reader with agentic-style text streaming"
   homepage "https://github.com/shytikov/lagom"
-  version "1.7.0"
+  version "1.8.0"
 
   on_arm do
-    url "https://github.com/shytikov/lagom/releases/download/v1.7.0/darwin-arm64.zip"
-    sha256 "25c8c5f879bfbb6ffb55d1b5b33bc38c9ad46294cf29db51b635acada77c739c"
+    url "https://github.com/shytikov/lagom/releases/download/v1.8.0/darwin-arm64.zip"
+    sha256 "c15b1c517afa593767837bf0cd5e9fb0af32a291538cf6837d8d463a2f5d0bf9"
   end
 
   on_intel do
-    url "https://github.com/shytikov/lagom/releases/download/v1.7.0/darwin-amd64.zip"
-    sha256 "40eb04e993527f0ba1f3da94f2926f06a8ebd27a4e46b4636777b78ae4c12763"
+    url "https://github.com/shytikov/lagom/releases/download/v1.8.0/darwin-amd64.zip"
+    sha256 "d6bb29405d9152ec84b557be56e65c623f4cf05ab0effcc743ae9693acdb4c87"
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/shytikov/lagom/releases/download/v1.7.0/linux-arm64.zip"
-      sha256 "dce5fc84b343b79eed846abc216db5aa052ef6523d3c033d40c7b51865165801"
+      url "https://github.com/shytikov/lagom/releases/download/v1.8.0/linux-arm64.zip"
+      sha256 "73ce3f68f13215814556a548c52d82aad51b61b540a8baaff6306885ea117b1d"
     end
 
     on_intel do
-      url "https://github.com/shytikov/lagom/releases/download/v1.7.0/linux-amd64.zip"
-      sha256 "714d283bf835fada6b0b12d741eed0ee6126fb46fba9781079bdacf943c67105"
+      url "https://github.com/shytikov/lagom/releases/download/v1.8.0/linux-amd64.zip"
+      sha256 "a94ec1ebe83368b50c9c6178fc438587a298f55c6c09c2b4079fec153c744edf"
     end
   end
 
