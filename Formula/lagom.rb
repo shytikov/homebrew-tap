@@ -4,19 +4,19 @@ class Lagom < Formula
 
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/shytikov/lagom/releases/download/v1.10.3/darwin-arm64.zip"
-      sha256 "2650d7748baff01576bb9e2fc9f7dbcb3de5b338f4cde08f266c8959f0fe9d43"
+      url "https://github.com/shytikov/lagom/releases/download/v1.11.0/darwin-arm64.zip"
+      sha256 "573b34fbeccb859d66430d9004f6de7ca567cc63092a029ef21c38d75d62134c"
     else
-      url "https://github.com/shytikov/lagom/releases/download/v1.10.3/darwin-amd64.zip"
-      sha256 "c2ef1f2ac38cecb9b821483d3885e2ab486d5bd101408a459b7e26c4148ffc97"
+      url "https://github.com/shytikov/lagom/releases/download/v1.11.0/darwin-amd64.zip"
+      sha256 "940af616b8f0b1949c012b842211e4d90edb9d611374baad5a72a60fd1ed8b59"
     end
   elsif OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/shytikov/lagom/releases/download/v1.10.3/linux-arm64.zip"
-      sha256 "89b6abad67a503c9dcf15b8444c061c53f110f5e1a5b0fc24144d45b0bdd637c"
+      url "https://github.com/shytikov/lagom/releases/download/v1.11.0/linux-arm64.zip"
+      sha256 "9c81a0cee44d58c1ce61fcabe8356fb82bc9c09c0db8a4791a99b05518a26246"
     else
-      url "https://github.com/shytikov/lagom/releases/download/v1.10.3/linux-amd64.zip"
-      sha256 "aa78781b5123990814f82d86773c67394f67d50c8fd647e5d5f8c00852c34c6c"
+      url "https://github.com/shytikov/lagom/releases/download/v1.11.0/linux-amd64.zip"
+      sha256 "a0fcf9d0dca42c240d074c3bc69343e4acde76c0bf72ff07a23d1598a684980e"
     end
   end
 
