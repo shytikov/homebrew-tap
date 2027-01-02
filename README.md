@@ -6,7 +6,7 @@ This tap contains the following apps:
 | --- | --- | --- |
 | `mg` | Lightweight terminal text editor with Emacs keybindings | [troglobit/mg](https://github.com/troglobit/mg) |
 | `kg` | Lightweight UTF-8 terminal text editor with Emacs keybindings | [troglobit/kg](https://github.com/troglobit/kg) |
-| `lagom` | Offline terminal EPUB reader | [shytikov/lagom](https://github.com/shytikov/lagom) |
+| `lagom` | Terminal ebook reader | [shytikov/lagom](https://github.com/shytikov/lagom) |
 | `epub2txt` | Command-line utility for extracting text from EPUB documents | [kevinboone/epub2txt2](https://github.com/kevinboone/epub2txt2) |
 
 ## Install
